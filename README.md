@@ -1,100 +1,53 @@
-# 🎓 Student Management System
+# Student Management System
 
-A beginner-friendly **Student Management System** developed using Python. This project helps manage student records, calculate academic performance, and generate class summaries.
+A simple desktop application built with **Python**, **Tkinter**, and **JSON** to manage student records, calculate grades and percentages automatically, and view class performance summaries.
 
-## 🚀 Features
-
-- **Add Student:** Store student roll number, name, and subject marks.
-- **View Students:** Display all registered student records.
-- **Search Student:** Find students using their roll number.
-- **Delete Student:** Remove student records.
-- **Automatic Calculations:** Calculate total marks, percentage, and grades.
-- **Class Performance:** View class average, topper, passed students, and failed students.
-- **Data Storage:** Save student information using JSON.
-
-## 🛠️ Technologies Used
-
-- Python
-- Tkinter (Graphical User Interface)
-- JSON (Data Storage)
-
-## 📚 Subjects
-
-The system supports five subjects:
-
-1. English
-2. Mathematics
-3. Physics
-4. Chemistry
-5. Computer Science
-
-## 📊 Grading System
-
-| Percentage | Grade |
-|---|---|
-| 90% and above | A+ |
-| 80%–89% | A |
-| 70%–79% | B |
-| 60%–69% | C |
-| 50%–59% | D |
-| Below 50% | F |
-
-**Passing Criteria:** Students must score at least 33 marks in every subject to pass.
-
-## 📁 Project Structure
+## Project Structure
 
 ```text
-Student-Management-System/
-│
-├── main.py
-├── student_management.py
-├── students.json
-└── README.md
+Python_Capstone/
+├── main.py                # Tkinter desktop GUI application
+├── student_management.py  # Core logic, calculations, JSON storage, and CLI mode
+├── students.json          # JSON file where student records are saved
+└── README.md              # Project documentation and run instructions
 ```
 
-## ⚙️ Installation and Setup
+## Features
 
-**Step 1: Clone the repository**
+1. **Add Student**: Enter roll number, name, and marks (0–100) for English, Mathematics, Physics, Chemistry, and Computer Science. Automatically prevents duplicate roll numbers and calculates total marks, percentage, and grade.
+2. **View All Students**: Displays all saved student records in a clean table (`Roll Number`, `Name`, `Total Marks`, `Percentage`, `Grade`) with an option to view individual subject marks.
+3. **Search Student**: Look up a student by roll number and view all subject marks, total, percentage, grade, and pass/fail status.
+4. **Delete Student**: Delete a student record by roll number after confirming in a popup dialog.
+5. **Class Performance Summary**: Shows total students, class average percentage, students passed, students failed, class topper, and topper percentage.
+6. **Exit**: Closes the application cleanly. All changes are saved automatically to `students.json`.
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+## Grading & Passing Rules
+
+- **Grades**:
+  - `90% and above`: `A+`
+  - `80% – 89.99%`: `A`
+  - `70% – 79.99%`: `B`
+  - `60% – 69.99%`: `C`
+  - `50% – 59.99%`: `D`
+  - `Below 50%`: `F`
+- **Passing Condition**: A student passes only if they score **33 or above** in every subject.
+
+## Requirements
+
+- Python 3.x (uses only built-in Python libraries: `tkinter`, `json`, `os`)
+- No external packages or database setup required.
+
+## How to Run on Windows (Using VS Code)
+
+1. Open the project folder in **VS Code** (`File` -> `Open Folder...`).
+2. Open `main.py` in the editor, or open the VS Code terminal (`Ctrl + ~`).
+3. Run the GUI application:
+   ```powershell
+   python main.py
+   ```
+   *(Or click the **Run Python File** ▶ button at the top-right of VS Code while `main.py` is open.)*
+
+*(Optional)* You can also still run the original command-line version with:
+```powershell
+python student_management.py
 ```
-
-**Step 2: Open the project folder**
-
-```bash
-cd Student-Management-System
-```
-
-**Step 3: Run the application**
-
-```bash
-python main.py
-```
-
-Tkinter is included with most standard Python installations. No additional packages should be required.
-
-## 💾 Data Storage
-
-Student information is stored in a JSON file named `students.json`. The application can load previously saved records when reopened.
-
-## 🎯 Project Objective
-
-The main objective of this project is to make student record management easier through a simple Python application. It also demonstrates basic Python concepts such as functions, loops, conditional statements, lists, dictionaries, file handling, and data management.
-
-## 👨‍💻 Developed By
-
-**Rohit Kumar**
-
-Python Capstone Project
-
-## 📌 Future Improvements
-
-- Better GUI design
-- Export student reports
-- Edit existing student records
-- Add student performance charts
-
----
-
-⭐ If you find this project useful, feel free to explore and improve it!
